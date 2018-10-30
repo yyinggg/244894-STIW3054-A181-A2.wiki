@@ -13,7 +13,7 @@ Youtube
 Reference
 * [Reference 1](https://www.mkyong.com/java/apache-poi-reading-and-writing-excel-file-in-java/)
 * [Reference 2](https://stackoverflow.com/questions/4696463/convert-text-into-pdf)
-*[Reference 3](https://www.baeldung.com/java-pdf-creation)
+* [Reference 3](https://www.baeldung.com/java-pdf-creation)
 
 JAR file
 * [Apache poi](http://www.java2s.com/Code/Jar/i/Downloaditextpdf540jar.htm) 
